@@ -1,0 +1,2 @@
+model_type,input_features,test_accuracy,test_precision,test_recall,test_f1_score,test_auc,training_samples,test_samples,architecture,total_parameters,epochs_trained,optimizer,learning_rate
+Simple Feedforward ANN,507,0.8014935255050659,0.8151238014378132,0.9597418261238061,0.8815409950596337,0.720554284483006,279026,119583,Input(507) -> Hidden(8) -> Output(1),4073,20,SGD,0.01
